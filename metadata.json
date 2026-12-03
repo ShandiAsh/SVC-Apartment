@@ -1,0 +1,6 @@
+{
+  "name": "SVC Billing & Payouts",
+  "description": "Automated departmental billing, Stripe payments & payouts, real-time transaction reporting, and printable receipt slips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
